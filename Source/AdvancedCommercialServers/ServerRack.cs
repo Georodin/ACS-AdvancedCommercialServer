@@ -116,7 +116,7 @@ namespace AdvancedCommercialServers
 
             HeatPusherPowered?.Tick();
         }
-#elif RW16
+#elif RW16 || RW17
         protected override void Tick()
         {
             base.Tick();
