@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    RimWorld 1.7 build. 1.7 runs on a .NET 10 runtime, so this is a separate
+    SDK-style project targeting net10.0. It compiles the same sources as the
+    1.4-1.6 project in ../AdvancedCommercialServers.
+
+    Build: dotnet build Source/AdvancedCommercialServers_1.7 -c Release
+    Override RimWorldDir if the game is installed elsewhere:
+      dotnet build ... -p:RimWorldDir="D:\Games\RimWorld"
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>AdvancedCommercialServers</RootNamespace>
+    <AssemblyName>AdvancedCommercialServers</AssemblyName>
+    <DefineConstants>$(DefineConstants);RW17</DefineConstants>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\AdvancedCommercialServers\*.cs" />
+    <Compile Include="..\AdvancedCommercialServers\Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Private=false: compile against the game, never copy its DLLs into the mod -->
+    <Reference Include="$(RimWorldDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(RimWorldDir)\UnityStubs.dll" Private="false" />
+  </ItemGroup>
+</Project>
