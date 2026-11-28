@@ -6,12 +6,12 @@ Generate resources with data-center flair. Build server racks, install servers, 
 
 ---
 
-## What’s New — October 2025
+## What’s New — ACS 1.7 (November 2026)
 
-- **RimWorld 1.6 support**, with an **updated 1.5 build** maintained.
-- **Core code refactor** of the generation system for cleaner architecture and fewer edge-case bugs.
-- **Custom resource list is now persistent** across saves/restarts (no more disappearing choices).
-- **Resource settings fixed** — values apply and serialize reliably.
+- Added an **experimental build for RimWorld 1.7 (Waylith)** on Steam’s `unstable` branch.
+- The package also includes builds for RimWorld **1.4, 1.5, and 1.6**.
+
+[Download ACS 1.7](https://github.com/Georodin/ACS-AdvancedCommercialServer/releases/tag/1.7)
 
 > ⚠️ I don’t have much time to maintain ACS right now. If you like the mod, please consider jumping in on GitHub. **PRs beat issues**—small, focused commits are super helpful.  
 > • Repo: https://github.com/Georodin/ACS-AdvancedCommercialServer  
@@ -110,12 +110,17 @@ All operating Server Racks contribute their **combined** research speed. Place a
 
 ## Compatibility
 
-- **RimWorld:** 1.6 (current) and 1.5 (maintained build)
+- **RimWorld 1.4, 1.5, and 1.6** have dedicated builds.
+- **RimWorld 1.7** has an experimental build for Steam’s `unstable` branch.
 - As always, back up your saves before reshuffling mods. When updating from older ACS versions, let the game load fully so settings migrate.
 
 ---
 
 ## Changelog
+
+### ACS 1.7 (November 2026)
+
+- Added a dedicated RimWorld 1.7 build for the Waylith engine. Thanks to [JeremyVyska](https://github.com/JeremyVyska) for the port.
 
 ### October 2025
 - Added RimWorld 1.6 support; maintained 1.5 build
